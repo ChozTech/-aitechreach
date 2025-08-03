@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TechReach | Break into Tech Sales</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Sell for a Company You Love</h1>
+    <p>TechReach equips you with everything you need to break into software sales: role guides, salary data, outreach templates, and top companies.</p>
+    <button onclick="scrollToRoles()">Explore Roles</button>
+  </header>
+  <main>
+    <section id="role-picker">
+      <h2>🔍 Choose a Role</h2>
+      <div class="role-buttons">
+        <button onclick="showRole('SDR')">SDR</button>
+        <button onclick="showRole('BDR')">BDR</button>
+        <button onclick="showRole('AE')">AE</button>
+        <button onclick="showRole('AM')">AM</button>
+      </div>
+      <input id="searchBar" type="text" placeholder="Search company (e.g., Salesforce)" oninput="searchCompany()"/>
+    </section>
+    <section id="role-info"></section>
+    <section id="company-salary"></section>
+  </main>
+  <footer><p>&copy; 2025 TechReach</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

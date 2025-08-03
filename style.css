@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom, #0d1a2d, #101c3a);
+  color: white;
+}
+header {
+  text-align: center;
+  padding: 3em 1em;
+}
+button {
+  background-color: #3474ff;
+  border: none;
+  padding: 0.6em 1.2em;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  margin: 0.3em;
+}
+#role-picker {
+  text-align: center;
+  margin: 2em 0;
+}
+.role-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+#searchBar {
+  margin-top: 1em;
+  padding: 0.6em;
+  border-radius: 5px;
+  width: 80%;
+  max-width: 400px;
+  font-size: 1em;
+}
+#role-info, #company-salary {
+  padding: 2em;
+  max-width: 900px;
+  margin: auto;
+  background: #1a2640;
+  border-radius: 10px;
+  margin-top: 2em;
+}
